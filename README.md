@@ -1,6 +1,6 @@
-## Hi there! 👋 I'm Atif Karim
+## Ahoy! I'm Atif Karim
 
-**Technical Product & Program Manager · AI/ML researcher · MSc in Computer Science & Engineering (BRAC University)**
+** Applied AI Engineer · AI/ML researcher · MSc in Computer Science & Engineering (BRAC University)**
 
 > 💼 **Open to work:** full-time **Product Manager, Technical Product Manager and Technical Program Manager** roles, as well as **Technical Writer / Technical Author** positions. Remote (international) or Dhaka. I'm also applying to PhD programs in trustworthy and efficient AI.
 
