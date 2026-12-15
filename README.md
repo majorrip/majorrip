@@ -18,8 +18,8 @@ I've spent about five years between engineering, documentation and product work:
 | Role | Company | Focus |
 |---|---|---|
 | Team Lead · Unqork Engineer · TPM | **All Gen Tech (AGT)**, Dhaka | Enterprise low-code apps, client handovers, Paws and CoSpace delivery |
-| Technical Documentation Specialist | **Optimizely** | Optimizely Graph and API docs, release ownership, CMS developer docs |
-| Technical Documentation Specialist | **Orbund** | Technical documentation |
+| Technical Specialist - II | **Optimizely** | Optimizely Graph and API docs, release ownership, CMS developer docs |
+| Technical Specialist | **Orbund** | Technical documentation |
 
 ### 📌 Featured work
 
