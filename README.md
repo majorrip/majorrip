@@ -2,9 +2,9 @@
 
 ** Applied AI Engineer · AI/ML researcher · MSc in Computer Science & Engineering (BRAC University)**
 
-> 💼 **Open to work:** full-time **Product Manager, Technical Product Manager and Technical Program Manager** roles, as well as **Technical Writer / Technical Author** positions. Remote (international) or Dhaka. I'm also applying to PhD programs in trustworthy and efficient AI.
+> 💼 **Open to work:** full-time **Applied AI Engineer, Technical Product Manager and Technical Program Manager** roles, as well as **FDE and AI Engineering** positions. Remote (international) or Dhaka. I'm also applying to PhD programs in trustworthy and efficient AI.
 
-I've spent about five years between engineering, documentation and product work: shipping enterprise low-code apps, running releases, unblocking dev teams, and turning complex systems into docs people actually use. On the research side, I work on making learning systems efficient and robust enough to run **at the edge and in decentralized settings**.
+I've spent about five years between engineering and product work: shipping enterprise low-code apps, running releases, unblocking dev teams, and turning complex systems into docs people actually use. On the research side, I work on making learning systems efficient and robust enough to run **at the edge and in decentralized settings**.
 
 ### 🧭 What I bring to a team
 
