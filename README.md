@@ -26,7 +26,7 @@ I build AI systems that hold up outside a notebook: agents wired to real tools, 
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🗂️ **[Nijesho Harness](https://github.com/majorrip/nijesho-harness)** | Windows AI assistant for your own files, in Bangla and English; runs scheduled agents and works with a local model, an office server or an online service | Rust · JavaScript · MCP · Ollama |
+| 🗂️ **[Nijesho Harness](https://github.com/majorrip/nijesho-harness)** | Open-source Windows AI assistant for your own files, in Bangla and English; runs scheduled agents and works with a local model, an office server or an online service | Rust · JavaScript · MCP · Ollama |
 | 🎓 **[EdgeVerify: MSc thesis](https://github.com/majorrip/EdgeVerify-Preventing-Representation-Collapse-in-JEPAs-for-Edge-Devices)** | Shows that *where* you place variance/covariance regularizers decides whether a JEPA silently collapses, and gives a fix that holds under FedAvg | PyTorch · LaTeX |
 | ⚡ **[Async non-blocking checkpointing](https://github.com/majorrip/POC-for-asynchronous-non-blocking-checkpointing)** | DataStates-LLM-style two-stage checkpointing (CUDA streams → pinned memory → background writer); cuts checkpoint stalls by about 93% | PyTorch · CUDA |
 | 🤖 **[RAG assistant (AI-model-1)](https://github.com/majorrip/AI-model-1)** | Retrieval-augmented Q&A over a SaaS product's help center that answers only from retrieved chunks and cites them; live demo rebuilt on Claude with BM25 retrieval | Python · LangChain · OpenAI · Claude |
